@@ -1,0 +1,30 @@
+
+.callout[data-callout="assumption"] {
+    --callout-color: var(--base-orange);
+    --callout-icon: search-x;
+}
+
+.callout[data-callout="negative"] {
+    --callout-color: var(--base-cherry);
+    --callout-icon: eye-off;
+}
+
+.callout[data-callout="analogy"] {
+    --callout-color: var(--base-violet);
+    --callout-icon: squares-subtract;
+}
+
+.callout[data-callout="evidence"] {
+    --callout-color: var(--base-brown);
+    --callout-icon: book-check;
+}
+
+.callout[data-callout="perception"] {
+    --callout-color: var(--base-salat);
+    --callout-icon: eye;
+}
+
+.callout[data-callout="logic"] {
+    --callout-color: var(--base-steel);
+    --callout-icon: lightbulb;
+}
