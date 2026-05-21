@@ -4,9 +4,17 @@
     --callout-icon: search-x;
 }
 
+.callout[data-callout="assumption"] strong {
+    color: var(--base-orange-hex) !important;
+}
+
 .callout[data-callout="negative"] {
     --callout-color: var(--base-cherry);
     --callout-icon: eye-off;
+}
+
+.callout[data-callout="negative"] strong {
+    color: var(--base-cherry-hex) !important;
 }
 
 .callout[data-callout="analogy"] {
@@ -14,9 +22,17 @@
     --callout-icon: squares-subtract;
 }
 
+.callout[data-callout="analogy"] strong {
+    color: var(--base-violet-hex) !important;
+}
+
 .callout[data-callout="evidence"] {
     --callout-color: var(--base-brown);
     --callout-icon: book-check;
+}
+
+.callout[data-callout="evidence"] strong {
+    color: var(--base-brown-hex) !important;
 }
 
 .callout[data-callout="perception"] {
@@ -24,7 +40,15 @@
     --callout-icon: eye;
 }
 
+.callout[data-callout="perception"] strong {
+    color: var(--base-salat-hex) !important;
+}
+
 .callout[data-callout="logic"] {
     --callout-color: var(--base-steel);
     --callout-icon: lightbulb;
+}
+
+.callout[data-callout="logic"] strong {
+    color: var(--base-steel-hex) !important;
 }

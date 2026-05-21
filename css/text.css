@@ -1,0 +1,54 @@
+/* Дополнительные настройки текста можно глянуть https://chat.deepseek.com/a/chat/s/35dc8e5b-e1c8-4d3f-99aa-1e73f7a16a0c */
+
+/* Режим чтения */
+.markdown-preview-view div:not(.list-item) > p,
+.markdown-preview-view div:not(.table) > p {
+    text-align: justify!important;
+    text-indent: 1.5em;
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+    text-indent: 0 !important;
+}
+
+/* Убираем отступ у первого абзаца после заголовка (опционально) */
+.markdown-preview-view h1 + p,
+.markdown-preview-view h2 + p,
+.markdown-preview-view h3 + p {
+    text-indent: 0;
+}
+
+.cm-s-obsidian .cm-line:not(.cm-list-item):not(.cm-table) {
+    text-align: justify!important;
+    text-indent: 1.5em;
+}
+
+/* Режим редактирования */
+.HyperMD-header {
+    text-indent: 0 !important;
+}
+
+.HyperMD-header + .cm-line:not(.cm-list-item):not(.cm-table) {
+    text-indent: 0 !important;
+}
+
+@media print {
+    /* Обычные параграфы */
+    body .markdown-preview-view p:not(.list-item p):not(.table p) {
+        text-align: justify !important;
+        text-indent: 1.5em;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        text-indent: 0 !important;
+    }
+}
+
+
+
+
+
