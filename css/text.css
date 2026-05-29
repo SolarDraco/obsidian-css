@@ -16,27 +16,58 @@
     text-indent: 0 !important;
 }
 
-/* Убираем отступ у первого абзаца после заголовка (опционально) */
+/* Убираем отступ у первого абзаца после заголовка */
 .markdown-preview-view h1 + p,
 .markdown-preview-view h2 + p,
 .markdown-preview-view h3 + p {
     text-indent: 0;
 }
 
+/* Режим редактирования */
 .cm-s-obsidian .cm-line:not(.cm-list-item):not(.cm-table) {
     text-align: justify!important;
     text-indent: 1.5em;
 }
 
-/* Режим редактирования */
 .HyperMD-header {
-    text-indent: 0 !important;
+    text-indent: 0!important;
 }
 
-.HyperMD-header + .cm-line:not(.cm-list-item):not(.cm-table) {
-    text-indent: 0 !important;
+/* Отступ у первого абзаца после заголовка */
+.HyperMD-header + .cm-line {
+    text-indent: 0!important;
 }
 
+.markdown-preview-view mark {
+    background-color: transparent!important;
+    border: 1px solid var(--base-brown-hex) !important;
+    padding: 0 2px !important;
+    border-radius: 3px !important;
+}
+
+.cm-s-obsidian .cm-highlight {
+    background-color: transparent!important;
+    border: 1px solid var(--base-brown-hex) !important;
+    padding: 0 2px !important;
+    border-radius: 3px !important;
+}
+
+/* Стиль для текста в списках */
+.cm-s-obsidian .cm-list-item,
+.cm-s-obsidian .cm-list-item .cm-line {
+    text-indent: 0!important;
+    text-align: left !important;
+}
+
+/* Стиль для таблиц */
+.cm-s-obsidian .cm-table-widget,
+.cm-s-obsidian .cm-table-widget .cm-line,
+.cm-s-obsidian .cm-line:has(.cm-table) {
+    text-indent: 0!important;
+    text-align: left !important;
+}
+
+/* PDF */
 @media print {
     /* Обычные параграфы */
     body .markdown-preview-view p:not(.list-item p):not(.table p) {
@@ -46,7 +77,19 @@
     h1, h2, h3, h4, h5, h6 {
         text-indent: 0 !important;
     }
+
+    .markdown-preview-view mark,
+    .cm-s-obsidian .cm-highlight {
+        background-color: transparent!important;
+        border: 1px solid var(--base-brown-hex) !important;
+        padding: 0 2px !important;
+        border-radius: 3px !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
 }
+
+
 
 
 
