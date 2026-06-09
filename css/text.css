@@ -1,4 +1,5 @@
 /* Дополнительные настройки текста можно глянуть https://chat.deepseek.com/a/chat/s/35dc8e5b-e1c8-4d3f-99aa-1e73f7a16a0c */
+/* Доп настройки для выделения https://chat.deepseek.com/a/chat/s/d4551e83-b770-4723-9ccc-ca82dd0d1b2c */
 
 /* Режим чтения */
 .markdown-preview-view div:not(.list-item) > p,
@@ -41,14 +42,14 @@
 .markdown-preview-view mark {
     background-color: transparent!important;
     border: 1px solid var(--base-brown-hex) !important;
-    padding: 0 2px !important;
+    padding: 0 3px 1px 3px !important;
     border-radius: 3px !important;
 }
 
 .cm-s-obsidian .cm-highlight {
     background-color: transparent!important;
     border: 1px solid var(--base-brown-hex) !important;
-    padding: 0 2px !important;
+    padding: 0 3px 1px 3px !important;
     border-radius: 3px !important;
 }
 
@@ -82,7 +83,7 @@
     .cm-s-obsidian .cm-highlight {
         background-color: transparent!important;
         border: 1px solid var(--base-brown-hex) !important;
-        padding: 0 2px !important;
+        padding: 0 3px 1px 3px !important;
         border-radius: 3px !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
