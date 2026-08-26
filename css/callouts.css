@@ -1,4 +1,5 @@
 
+/*Cognitive callouts*/
 .callout[data-callout="assumption"] {
     --callout-color: var(--base-orange);
     --callout-icon: search-x;
@@ -52,3 +53,33 @@
 .callout[data-callout="logic"] strong {
     color: var(--base-steel-hex) !important;
 }
+
+/*log callouts*/
+
+.callout[data-callout="think"] {
+    --callout-color: var(--base-steel);
+    --callout-icon: lightbulb;
+}
+
+.callout[data-callout="think"] strong {
+    color: var(--base-steel-hex) !important;
+}
+
+.callout[data-callout="transferred"] {
+    --callout-color: var(--base-steel);
+    --callout-icon: chevrons-down;
+}
+
+.callout[data-callout="transferred"] strong {
+    color: var(--base-steel-hex) !important;
+}
+
+.callout[data-callout="duplicate"] {
+    --callout-color: var(--base-steel);
+    --callout-icon: copy-minus;
+}
+
+.callout[data-callout="duplicate"] strong {
+    color: var(--base-steel-hex) !important;
+}
+
