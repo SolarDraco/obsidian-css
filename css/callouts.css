@@ -1,7 +1,7 @@
 
 /*Cognitive callouts*/
 .callout[data-callout="assumption"] {
-    --callout-color: var(--base-orange);
+    --callout-color: var(--base-orange-hex);
     --callout-icon: search-x;
 }
 
@@ -10,34 +10,34 @@
 }
 
 .callout[data-callout="negative"] {
-    --callout-color: var(--base-cherry);
+    --callout-color: var(--base-cherry-hex);
     --callout-icon: eye-off;
 }
 
 .callout[data-callout="negative"] strong {
-    color: var(--base-cherry-hex) !important;
+    color: var(--base-cherry-hex);
 }
 
 .callout[data-callout="analogy"] {
-    --callout-color: var(--base-violet);
+    --callout-color: var(--base-violet-hex);
     --callout-icon: squares-subtract;
 }
 
 .callout[data-callout="analogy"] strong {
-    color: var(--base-violet-hex) !important;
+    color: var(--base-violet-hex);
 }
 
 .callout[data-callout="evidence"] {
-    --callout-color: var(--base-brown);
+    --callout-color: var(--base-beige-hex);
     --callout-icon: book-check;
 }
 
 .callout[data-callout="evidence"] strong {
-    color: var(--base-brown-hex) !important;
+    color: var(--base-beige-hex) !important;
 }
 
 .callout[data-callout="perception"] {
-    --callout-color: var(--base-salat);
+    --callout-color: var(--base-salat-hex);
     --callout-icon: eye;
 }
 
@@ -46,40 +46,40 @@
 }
 
 .callout[data-callout="logic"] {
-    --callout-color: var(--base-steel);
+    --callout-color: var(--base-steel-hex);
     --callout-icon: lightbulb;
 }
 
 .callout[data-callout="logic"] strong {
-    color: var(--base-steel-hex) !important;
+    color: var(--base-steel-bold);
 }
 
 /*log callouts*/
 
 .callout[data-callout="think"] {
-    --callout-color: var(--base-steel);
+    --callout-color: var(--base-steel-hex);
     --callout-icon: lightbulb;
 }
 
 .callout[data-callout="think"] strong {
-    color: var(--base-steel-hex) !important;
+    color: var(--base-steel-bold) !important;
 }
 
 .callout[data-callout="transferred"] {
-    --callout-color: var(--base-steel);
+    --callout-color: var(--base-steel-hex);
     --callout-icon: chevrons-down;
 }
 
 .callout[data-callout="transferred"] strong {
-    color: var(--base-steel-hex) !important;
+    color: var(--base-steel-bold) !important;
 }
 
 .callout[data-callout="duplicate"] {
-    --callout-color: var(--base-steel);
+    --callout-color: var(--base-steel-hex);
     --callout-icon: copy-minus;
 }
 
 .callout[data-callout="duplicate"] strong {
-    color: var(--base-steel-hex) !important;
+    color: var(--base-steel-bold) !important;
 }
 
